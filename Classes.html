@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <link rel="stylesheet" href="style.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia&display=swap" rel="stylesheet">
+   <title>Little Lady Glass - Classes</title>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container-fluid">
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="Homepage.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="Materials.html">Materials</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="Tutorial.html">Tutorial</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="ScienceCG.html">Science of Colored Glass</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="FreePatterns.html">Free Weekly Patterns</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="Classes.html">Classes</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+<div id="top">
+<img src="Logo.png" alt="Little Lady Glass Logo" width="150" id="logo">
+<h1 class="name">Little Lady Glass</h1>
+</div>
+
+<div id="container">
+  <header>
+    <h1>Stained Glass Classes</h1>
+</header>
+  <div class="content-1C">
+    <p>Partnering with the local creative center, Little Lady Glass ©️ hosts stained glass classes every month. These are four-week classes, meeting every Saturday. You will learn the basics of stained glass and even create a beautiful piece of your choice to take home. Here is the schedule for the month:</p>
+  </div>
+  <div class="content-2C">
+    <h2>Prices</h2>
+<p>Each class costs $100 ( $25 per session.)</p>
+<p>If something arises and the session happens to be canceled or you need to cancel yourself within 48 hours, there is no fee or penalty at all.</p>
+<p>If you cancel within 48 hours beforehand, there is a $15 fee for the day. This is to protect our employees at the creativity center and the artist with Little Lady Glass. </p>
+</div>
+  <div class="content-3C">
+    <p>Interested in a class? Feel free to send us a request or contact us directly </p>
+    <p>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="fullname">
+   </p>
+   <p>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email">
+   </p>
+<p>
+<label for="submit">Comments</label>
+</br>
+      <textarea style="width: 400px; height: 150px;">Type Here...</textarea>
+</br>
+<input type="submit" value="SUBMIT" class="submit" onclick="displayMessage()">
+</br>
+<div id="message-container">&nbsp;</div>
+
+<script>
+  function displayMessage() {
+    const container = document.getElementById('message-container');
+    
+    container.innerHTML = 'Thank you! Your Request was successfully entered.';
+  }
+</script>
+   </p>
+
+</div>
+  <footer>
+    <h2>Contact Us </h2>
+    <p>Phone: (724) 344-9263</p>
+    <p>Email: littleladyglasscreations@gmail.com</p>
+</footer>
+</div>
+</main>
+</body>
+</html>
